@@ -1,3 +1,6 @@
-agno>=2.2.10
+# agno[os] extra: investment_agent.py imports AgentOS from agno.os,
+# which needs fastapi/uvicorn — plain `agno` does not install them,
+# so a fresh install crashed on import.
+agno[os]>=2.2.10
 google-genai
 yfinance
